@@ -1,0 +1,1 @@
+{"name":"Local: prob4","url":"d:\\My soft D\\CSE Course\\Club\\Structure In C\\prob4.c","tests":[{"id":1767165571239,"input":"Soap 20\nOil 10\nGlass 30","output":"Total price: 60.00\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\My soft D\\CSE Course\\Club\\Structure In C\\prob4.c","group":"local","local":true}
